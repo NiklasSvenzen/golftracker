@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg19" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball19" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg19)"/>
+
+  <!-- Golfer (clean silhouette) -->
+  <circle cx="30" cy="148" r="8" fill="#ECFDF5"/>
+  <line x1="30" y1="156" x2="30" y2="178" stroke="#ECFDF5" stroke-width="5" stroke-linecap="round"/>
+  <line x1="30" y1="167" x2="23" y2="188" stroke="#ECFDF5" stroke-width="5" stroke-linecap="round"/>
+  <line x1="30" y1="167" x2="37" y2="188" stroke="#ECFDF5" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Club -->
+  <path d="M 30 160 L 52 130" stroke="#ECFDF5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 52 130 L 64 105" stroke="#D1FAE5" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="64" cy="98" rx="14" ry="21" fill="#D1FAE5" transform="rotate(-26 64 98)"/>
+
+  <!-- Swing path (prominent) -->
+  <path d="M 18 135 Q 32 160, 64 98" stroke="#B91C1C" stroke-width="4"
+        fill="none" stroke-linecap="round" opacity="0.8" stroke-dasharray="10,7"/>
+
+  <!-- Impact -->
+  <circle cx="52" cy="130" r="9" fill="none" stroke="#DC2626" stroke-width="3.5" opacity="0.8"/>
+  <circle cx="52" cy="130" r="5" fill="#DC2626"/>
+
+  <!-- Metrics bars -->
+  <rect x="20" y="32" width="13" height="55" rx="6.5" fill="#ECFDF5" opacity="0.75"/>
+  <rect x="37" y="22" width="13" height="65" rx="6.5" fill="#ECFDF5" opacity="0.9"/>
+  <rect x="54" y="28" width="13" height="59" rx="6.5" fill="#ECFDF5" opacity="0.82"/>
+
+  <!-- Ball flight -->
+  <path d="M 58 126 Q 115 42, 165 78" stroke="#FFFFFF" stroke-width="7"
+        fill="none" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Tracking markers -->
+  <circle cx="85" cy="92" r="6" fill="#B91C1C"/>
+  <circle cx="118" cy="55" r="6" fill="#B91C1C" opacity="0.8"/>
+  <circle cx="145" cy="63" r="6" fill="#B91C1C"/>
+
+  <!-- Apex -->
+  <line x1="118" y1="55" x2="118" y2="32" stroke="#ECFDF5" stroke-width="3" opacity="0.9" stroke-dasharray="5,4"/>
+  <circle cx="118" cy="22" r="15" fill="#ECFDF5" opacity="0.5"/>
+  <text x="118" y="28" fill="#FFFFFF" font-size="12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">MAX</text>
+
+  <!-- Golf ball -->
+  <circle cx="165" cy="78" r="42" fill="url(#ball19)"/>
+
+  <!-- Dimples -->
+  <circle cx="146" cy="60" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="165" cy="57" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="184" cy="62" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="144" cy="78" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="158" cy="74" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="172" cy="74" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="186" cy="80" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="150" cy="93" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="166" cy="96" r="5" fill="#D1D5DB" opacity="0.28"/>
+  <circle cx="180" cy="93" r="5" fill="#D1D5DB" opacity="0.28"/>
+
+  <!-- Motion vectors -->
+  <path d="M 169 76 L 192 61" stroke="#B91C1C" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 171 83 L 195 74" stroke="#B91C1C" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Stats (minimal, elegant) -->
+  <rect x="110" y="150" width="75" height="35" rx="8" fill="#000000" opacity="0.25"/>
+  <text x="147" y="165" fill="#ECFDF5" font-size="10" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">BALL SPEED</text>
+  <text x="147" y="179" fill="#D1FAE5" font-size="14" text-anchor="middle" font-family="monospace" font-weight="bold">145 mph</text>
+</svg>

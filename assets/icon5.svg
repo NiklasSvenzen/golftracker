@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EF4444;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball5" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg5)"/>
+
+  <!-- Line graph in background -->
+  <polyline points="25,150 40,130 55,140 70,110 85,120 100,80"
+            stroke="#FFFFFF" stroke-width="2.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+
+  <!-- Data points on graph -->
+  <circle cx="25" cy="150" r="3" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="40" cy="130" r="3" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="55" cy="140" r="3" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="70" cy="110" r="3" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="85" cy="120" r="3" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- Curved trajectory -->
+  <path d="M 100 80 Q 130 60, 150 85" stroke="#FFFFFF" stroke-width="3.5"
+        fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Golf ball -->
+  <circle cx="150" cy="85" r="32" fill="url(#ball5)"/>
+
+  <!-- Dimples -->
+  <circle cx="137" cy="72" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="150" cy="70" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="163" cy="74" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="135" cy="85" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="145" cy="82" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="155" cy="82" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="165" cy="87" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="140" cy="95" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="152" cy="98" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="163" cy="95" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+
+  <!-- Speed/spin indicators -->
+  <path d="M 153 83 L 172 70" stroke="#FDE047" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 156 87 L 178 80" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 158 92 L 182 90" stroke="#FDE047" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Stats indicators -->
+  <rect x="145" y="135" width="35" height="4" rx="2" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="145" y="143" width="28" height="4" rx="2" fill="#FFFFFF" opacity="0.4"/>
+  <rect x="145" y="151" width="42" height="4" rx="2" fill="#FFFFFF" opacity="0.6"/>
+</svg>

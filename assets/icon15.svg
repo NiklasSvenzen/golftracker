@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg15" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball15" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg15)"/>
+
+  <!-- Subtle grid (reduced) -->
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#FFFFFF" stroke-width="0.5" opacity="0.08"/>
+  <line x1="100" y1="0" x2="100" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.08"/>
+
+  <!-- Golfer stick figure (cleaner) -->
+  <circle cx="35" cy="135" r="6" fill="#D1FAE5" opacity="0.8"/>
+  <line x1="35" y1="141" x2="35" y2="160" stroke="#D1FAE5" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="35" y1="150" x2="29" y2="172" stroke="#D1FAE5" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="35" y1="150" x2="41" y2="172" stroke="#D1FAE5" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Arms and club -->
+  <path d="M 35 145 L 62 108" stroke="#D1FAE5" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 62 108 L 78 78" stroke="#ECFDF5" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="78" cy="72" rx="11" ry="17" fill="#ECFDF5" transform="rotate(-35 78 72)"/>
+
+  <!-- Swing arc (simplified) -->
+  <path d="M 25 115 Q 40 145, 78 72" stroke="#DC2626" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.7" stroke-dasharray="6,4"/>
+
+  <!-- Impact point -->
+  <circle cx="62" cy="108" r="8" fill="none" stroke="#DC2626" stroke-width="2.5" opacity="0.6"/>
+  <circle cx="62" cy="108" r="4" fill="#DC2626" opacity="0.8"/>
+
+  <!-- Analysis metrics (cleaner positioning) -->
+  <rect x="25" y="30" width="9" height="45" rx="4.5" fill="#D1FAE5" opacity="0.75"/>
+  <rect x="38" y="22" width="9" height="53" rx="4.5" fill="#D1FAE5" opacity="0.85"/>
+  <rect x="51" y="27" width="9" height="48" rx="4.5" fill="#D1FAE5" opacity="0.8"/>
+
+  <!-- Label -->
+  <text x="38" y="88" fill="#D1FAE5" font-size="9" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">SWING</text>
+
+  <!-- Ball trajectory (cleaner path) -->
+  <path d="M 65 105 Q 115 35, 160 75" stroke="#FFFFFF" stroke-width="5"
+        fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Flight tracking points (fewer, cleaner) -->
+  <circle cx="85" cy="80" r="4" fill="#DC2626" opacity="0.85"/>
+  <circle cx="115" cy="50" r="4" fill="#DC2626" opacity="0.75"/>
+  <circle cx="140" cy="58" r="4" fill="#DC2626" opacity="0.85"/>
+
+  <!-- Peak marker -->
+  <line x1="115" y1="50" x2="115" y2="35" stroke="#D1FAE5" stroke-width="2" opacity="0.8" stroke-dasharray="3,3"/>
+  <circle cx="115" cy="28" r="11" fill="#D1FAE5" opacity="0.4"/>
+  <text x="115" y="32" fill="#FFFFFF" font-size="10" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">MAX</text>
+
+  <!-- Golf ball (larger, cleaner) -->
+  <circle cx="160" cy="75" r="35" fill="url(#ball15)"/>
+
+  <!-- Dimples (fewer, cleaner pattern) -->
+  <circle cx="145" cy="61" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="160" cy="58" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="175" cy="63" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="144" cy="75" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="155" cy="72" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="165" cy="72" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="176" cy="77" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="148" cy="87" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="161" cy="90" r="4" fill="#D1D5DB" opacity="0.35"/>
+  <circle cx="172" cy="87" r="4" fill="#D1D5DB" opacity="0.35"/>
+
+  <!-- Ball velocity indicators -->
+  <path d="M 163 73 L 182 62" stroke="#DC2626" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 165 79 L 185 72" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Data readouts (better positioned, cleaner) -->
+  <rect x="120" y="140" width="65" height="12" rx="3" fill="#D1FAE5" opacity="0.35"/>
+  <text x="125" y="149" fill="#FFFFFF" font-size="9" font-family="Arial, sans-serif" font-weight="bold">BALL SPEED</text>
+
+  <rect x="120" y="156" width="65" height="12" rx="3" fill="#D1FAE5" opacity="0.35"/>
+  <text x="125" y="165" fill="#FFFFFF" font-size="9" font-family="Arial, sans-serif" font-weight="bold">CARRY DIST</text>
+</svg>

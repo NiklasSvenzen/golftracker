@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Golf Tracker</string>
+    <string name="record_swing">Record Swing</string>
+    <string name="view_history">View History</string>
+    <string name="settings">Calibrate Camera</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="camera_permission_required">Camera permission is required to record swings</string>
+    <string name="analyze_swing">Analyze Swing</string>
+    <string name="club_head_speed">Club Head Speed</string>
+    <string name="swing_tempo">Swing Tempo</string>
+    <string name="swing_plane">Swing Path</string>
+</resources>

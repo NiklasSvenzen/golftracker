@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A855F7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball8" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg8)"/>
+
+  <!-- Circular progress bars (spin rate, speed, etc) -->
+  <circle cx="50" cy="140" r="15" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.3"/>
+  <circle cx="50" cy="140" r="15" fill="none" stroke="#FCD34D" stroke-width="3"
+          stroke-dasharray="60 35" opacity="0.8" stroke-linecap="round" transform="rotate(-90 50 140)"/>
+
+  <circle cx="80" cy="150" r="12" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.3"/>
+  <circle cx="80" cy="150" r="12" fill="none" stroke="#34D399" stroke-width="2.5"
+          stroke-dasharray="45 30" opacity="0.8" stroke-linecap="round" transform="rotate(-90 80 150)"/>
+
+  <circle cx="110" cy="155" r="10" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.3"/>
+  <circle cx="110" cy="155" r="10" fill="none" stroke="#60A5FA" stroke-width="2"
+          stroke-dasharray="38 25" opacity="0.8" stroke-linecap="round" transform="rotate(-90 110 155)"/>
+
+  <!-- Flight path with elevation -->
+  <path d="M 40 130 Q 90 50, 145 90" stroke="#FFFFFF" stroke-width="3.5"
+        fill="none" stroke-linecap="round" opacity="0.6" stroke-dasharray="6,3"/>
+
+  <!-- Tracking points along path -->
+  <circle cx="50" cy="115" r="3" fill="#FCD34D" opacity="0.9"/>
+  <circle cx="70" cy="85" r="3" fill="#FCD34D" opacity="0.8"/>
+  <circle cx="95" cy="65" r="3" fill="#FCD34D" opacity="0.7"/>
+  <circle cx="120" cy="72" r="3" fill="#FCD34D" opacity="0.8"/>
+
+  <!-- Golf ball -->
+  <circle cx="145" cy="90" r="33" fill="url(#ball8)"/>
+
+  <!-- Dimples -->
+  <circle cx="131" cy="76" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="145" cy="74" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="159" cy="78" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="129" cy="90" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="139" cy="87" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="151" cy="87" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="161" cy="91" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="134" cy="101" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="146" cy="104" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="158" cy="100" r="4" fill="#D1D5DB" opacity="0.4"/>
+
+  <!-- Spin direction indicator (curved arrows) -->
+  <path d="M 150 87 Q 165 75, 175 80" stroke="#F472B6" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 175 80 L 172 74" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 175 80 L 180 78" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Distance marker -->
+  <text x="148" y="130" fill="#FFFFFF" font-size="14" text-anchor="middle" opacity="0.6" font-family="Arial, sans-serif" font-weight="bold">285Y</text>
+</svg>

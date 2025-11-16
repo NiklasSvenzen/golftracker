@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball14" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg14)"/>
+
+  <!-- Grid -->
+  <line x1="50" y1="0" x2="50" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="100" y1="0" x2="100" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="150" y1="0" x2="150" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="50" x2="200" y2="50" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="150" x2="200" y2="150" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Golfer stick figure -->
+  <circle cx="32" cy="130" r="5.5" fill="#D1FAE5" opacity="0.7"/>
+  <line x1="32" y1="136" x2="32" y2="155" stroke="#D1FAE5" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="32" y1="145" x2="27" y2="168" stroke="#D1FAE5" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="32" y1="145" x2="37" y2="168" stroke="#D1FAE5" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Arms and club in follow-through -->
+  <path d="M 32 140 L 55 108" stroke="#D1FAE5" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 55 108 L 70 82" stroke="#ECFDF5" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="70" cy="76" rx="10" ry="16" fill="#ECFDF5" transform="rotate(-35 70 76)"/>
+
+  <!-- Backswing ghost position -->
+  <path d="M 32 140 L 25 125 L 22 110" stroke="#D1FAE5" stroke-width="2" stroke-linecap="round" opacity="0.25" stroke-dasharray="3,2"/>
+
+  <!-- Complete swing arc -->
+  <path d="M 22 110 Q 32 145, 70 76" stroke="#FCD34D" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.6" stroke-dasharray="5,3"/>
+
+  <!-- Impact flash/burst -->
+  <circle cx="55" cy="108" r="10" fill="none" stroke="#FCD34D" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="55" cy="108" r="5" fill="#FCD34D" opacity="0.7"/>
+
+  <!-- Analysis metrics -->
+  <rect x="22" y="38" width="8" height="40" rx="4" fill="#D1FAE5" opacity="0.7"/>
+  <rect x="34" y="28" width="8" height="50" rx="4" fill="#D1FAE5" opacity="0.85"/>
+  <rect x="46" y="34" width="8" height="44" rx="4" fill="#D1FAE5" opacity="0.75"/>
+  <rect x="58" y="31" width="8" height="47" rx="4" fill="#D1FAE5" opacity="0.8"/>
+
+  <!-- Metric labels -->
+  <text x="45" y="23" fill="#D1FAE5" font-size="8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">ANALYSIS</text>
+
+  <!-- Ball trajectory from impact -->
+  <path d="M 58 106 Q 108 38, 155 82" stroke="#FFFFFF" stroke-width="4.5"
+        fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Flight data points -->
+  <circle cx="72" cy="88" r="3.5" fill="#FCD34D" opacity="0.85"/>
+  <circle cx="92" cy="62" r="3.5" fill="#FCD34D" opacity="0.75"/>
+  <circle cx="113" cy="45" r="3.5" fill="#FCD34D" opacity="0.65"/>
+  <circle cx="133" cy="53" r="3.5" fill="#FCD34D" opacity="0.75"/>
+
+  <!-- Launch parameters -->
+  <line x1="58" y1="106" x2="75" y2="106" stroke="#A7F3D0" stroke-width="1.5" opacity="0.75" stroke-dasharray="2,1"/>
+  <line x1="58" y1="106" x2="72" y2="88" stroke="#A7F3D0" stroke-width="1.5" opacity="0.75"/>
+  <path d="M 66 106 A 10 10 0 0 1 64 97" stroke="#A7F3D0" stroke-width="1.5" fill="none" opacity="0.75"/>
+
+  <!-- Peak height marker -->
+  <line x1="113" y1="45" x2="113" y2="30" stroke="#D1FAE5" stroke-width="1.5" opacity="0.8" stroke-dasharray="2,2"/>
+  <circle cx="113" cy="25" r="10" fill="#D1FAE5" opacity="0.35"/>
+  <text x="113" y="29" fill="#FFFFFF" font-size="9" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">MAX</text>
+
+  <!-- Golf ball -->
+  <circle cx="155" cy="82" r="32" fill="url(#ball14)"/>
+
+  <!-- Dimples -->
+  <circle cx="141" cy="69" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="155" cy="67" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="169" cy="71" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="139" cy="82" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="149" cy="79" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="161" cy="79" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="171" cy="84" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="144" cy="92" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="156" cy="95" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="167" cy="92" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+
+  <!-- Ball spin/velocity -->
+  <path d="M 158 80 L 178 67" stroke="#FCD34D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 160 85 L 182 77" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 162 90 L 185 87" stroke="#FCD34D" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Data output panels -->
+  <rect x="150" y="120" width="38" height="7" rx="2" fill="#D1FAE5" opacity="0.5"/>
+  <rect x="150" y="131" width="30" height="7" rx="2" fill="#D1FAE5" opacity="0.45"/>
+  <rect x="150" y="142" width="42" height="7" rx="2" fill="#D1FAE5" opacity="0.55"/>
+
+  <!-- Small data labels -->
+  <text x="152" y="126" fill="#047857" font-size="6" font-family="monospace" font-weight="bold">BALL SPEED</text>
+  <text x="152" y="137" fill="#047857" font-size="6" font-family="monospace" font-weight="bold">SPIN RPM</text>
+  <text x="152" y="148" fill="#047857" font-size="6" font-family="monospace" font-weight="bold">DISTANCE</text>
+</svg>

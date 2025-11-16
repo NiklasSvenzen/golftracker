@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball18" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg18)"/>
+
+  <!-- Reference line -->
+  <line x1="0" y1="115" x2="200" y2="115" stroke="#FFFFFF" stroke-width="0.5" opacity="0.08"/>
+
+  <!-- Golfer figure (bold, clear) -->
+  <circle cx="28" cy="142" r="7.5" fill="#ECFDF5" opacity="0.9"/>
+  <line x1="28" y1="150" x2="28" y2="172" stroke="#ECFDF5" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <line x1="28" y1="161" x2="22" y2="182" stroke="#ECFDF5" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <line x1="28" y1="161" x2="34" y2="182" stroke="#ECFDF5" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Arms and club -->
+  <path d="M 28 153 L 50 122" stroke="#ECFDF5" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 50 122 L 63 95" stroke="#D1FAE5" stroke-width="5.5" stroke-linecap="round"/>
+  <ellipse cx="63" cy="88" rx="13" ry="20" fill="#D1FAE5" transform="rotate(-28 63 88)"/>
+
+  <!-- Swing arc (bold) -->
+  <path d="M 18 128 Q 32 153, 63 88" stroke="#DC2626" stroke-width="3.5"
+        fill="none" stroke-linecap="round" opacity="0.8" stroke-dasharray="8,6"/>
+
+  <!-- Impact point -->
+  <circle cx="50" cy="122" r="8" fill="none" stroke="#DC2626" stroke-width="3" opacity="0.75"/>
+  <circle cx="50" cy="122" r="4" fill="#DC2626" opacity="0.95"/>
+
+  <!-- Analysis bars (cleaner, top-left) -->
+  <g>
+    <rect x="18" y="28" width="12" height="52" rx="6" fill="#ECFDF5" opacity="0.75"/>
+    <rect x="34" y="20" width="12" height="60" rx="6" fill="#ECFDF5" opacity="0.9"/>
+    <rect x="50" y="25" width="12" height="55" rx="6" fill="#ECFDF5" opacity="0.82"/>
+    <text x="40" y="92" fill="#ECFDF5" font-size="10" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">SWING</text>
+  </g>
+
+  <!-- Ball trajectory (smooth, bold) -->
+  <path d="M 58 118 Q 112 38, 162 75" stroke="#FFFFFF" stroke-width="6"
+        fill="none" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- Flight tracking (clean) -->
+  <circle cx="82" cy="85" r="5" fill="#DC2626" opacity="0.95"/>
+  <circle cx="112" cy="50" r="5" fill="#DC2626" opacity="0.8"/>
+  <circle cx="142" cy="58" r="5" fill="#DC2626" opacity="0.95"/>
+
+  <!-- Peak marker -->
+  <line x1="112" y1="50" x2="112" y2="30" stroke="#ECFDF5" stroke-width="2.5" opacity="0.9" stroke-dasharray="4,4"/>
+  <circle cx="112" cy="22" r="14" fill="#ECFDF5" opacity="0.45"/>
+  <text x="112" y="27" fill="#FFFFFF" font-size="11" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">PEAK</text>
+
+  <!-- Golf ball (prominent) -->
+  <circle cx="162" cy="75" r="40" fill="url(#ball18)"/>
+
+  <!-- Dimples (subtle) -->
+  <circle cx="144" cy="58" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="162" cy="55" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="180" cy="60" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="142" cy="75" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="156" cy="71" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="168" cy="71" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="182" cy="77" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="148" cy="90" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="163" cy="93" r="5" fill="#D1D5DB" opacity="0.3"/>
+  <circle cx="176" cy="90" r="5" fill="#D1D5DB" opacity="0.3"/>
+
+  <!-- Spin/speed indicators -->
+  <path d="M 166 73 L 188 59" stroke="#DC2626" stroke-width="4" stroke-linecap="round" opacity="0.95"/>
+  <path d="M 168 80 L 192 71" stroke="#DC2626" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Data panel (bottom, clean design) -->
+  <rect x="105" y="145" width="82" height="42" rx="8" fill="#000000" opacity="0.25"/>
+  <text x="146" y="161" fill="#ECFDF5" font-size="10" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">METRICS</text>
+  <rect x="112" y="167" width="68" height="1" fill="#ECFDF5" opacity="0.3"/>
+  <text x="115" y="179" fill="#ECFDF5" font-size="9" font-family="Arial, sans-serif" font-weight="bold">SPEED</text>
+  <text x="166" y="179" fill="#D1FAE5" font-size="9" font-family="monospace" text-anchor="end">145</text>
+</svg>

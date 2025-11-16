@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg13" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#34D399;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball13" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg13)"/>
+
+  <!-- Grid -->
+  <line x1="50" y1="0" x2="50" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="100" y1="0" x2="100" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="150" y1="0" x2="150" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="50" x2="200" y2="50" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+  <line x1="0" y1="150" x2="200" y2="150" stroke="#FFFFFF" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Golf club at impact -->
+  <path d="M 42 152 L 58 112" stroke="#D1FAE5" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="58" cy="106" rx="10" ry="15" fill="#D1FAE5" transform="rotate(-28 58 106)"/>
+
+  <!-- Previous club positions (showing swing) -->
+  <path d="M 30 155 L 40 130" stroke="#D1FAE5" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+  <path d="M 35 154 L 48 120" stroke="#D1FAE5" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Full swing arc path -->
+  <path d="M 25 160 Q 40 125, 62 102" stroke="#FDE047" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.7" stroke-dasharray="4,2"/>
+
+  <!-- Impact analysis box -->
+  <rect x="50" y="95" width="20" height="20" rx="3" fill="none" stroke="#FDE047" stroke-width="2" opacity="0.6"/>
+  <circle cx="60" cy="105" r="3" fill="#FDE047" opacity="0.9"/>
+
+  <!-- Performance metrics bars -->
+  <rect x="28" y="42" width="7" height="36" rx="3.5" fill="#D1FAE5" opacity="0.75"/>
+  <rect x="39" y="32" width="7" height="46" rx="3.5" fill="#D1FAE5" opacity="0.85"/>
+  <rect x="50" y="38" width="7" height="40" rx="3.5" fill="#D1FAE5" opacity="0.8"/>
+  <rect x="61" y="35" width="7" height="43" rx="3.5" fill="#D1FAE5" opacity="0.82"/>
+
+  <!-- Measurement labels -->
+  <text x="28" y="25" fill="#D1FAE5" font-size="7" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold">CLUB</text>
+  <text x="28" y="92" fill="#D1FAE5" font-size="7" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold">SPEED</text>
+
+  <!-- Ball launch from impact -->
+  <path d="M 62 102 Q 110 42, 152 85" stroke="#FFFFFF" stroke-width="4.5"
+        fill="none" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Launch data visualization -->
+  <circle cx="75" cy="85" r="3.5" fill="#FDE047" opacity="0.85"/>
+  <circle cx="95" cy="62" r="3.5" fill="#FDE047" opacity="0.75"/>
+  <circle cx="115" cy="48" r="3.5" fill="#FDE047" opacity="0.65"/>
+  <circle cx="133" cy="58" r="3.5" fill="#FDE047" opacity="0.75"/>
+
+  <!-- Launch angle measurement -->
+  <line x1="62" y1="102" x2="80" y2="102" stroke="#A7F3D0" stroke-width="1.5" opacity="0.7" stroke-dasharray="2,1"/>
+  <line x1="62" y1="102" x2="75" y2="85" stroke="#A7F3D0" stroke-width="1.5" opacity="0.7"/>
+  <path d="M 70 102 A 10 10 0 0 1 68 94" stroke="#A7F3D0" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <text x="83" y="105" fill="#D1FAE5" font-size="9" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold">∠</text>
+
+  <!-- Apex indicator -->
+  <line x1="115" y1="48" x2="115" y2="34" stroke="#D1FAE5" stroke-width="1.5" opacity="0.75" stroke-dasharray="2,2"/>
+  <rect x="105" y="22" width="20" height="10" rx="2" fill="#D1FAE5" opacity="0.35"/>
+  <text x="115" y="29" fill="#FFFFFF" font-size="8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">APEX</text>
+
+  <!-- Golf ball -->
+  <circle cx="152" cy="85" r="31" fill="url(#ball13)"/>
+
+  <!-- Dimples -->
+  <circle cx="139" cy="72" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="152" cy="70" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="165" cy="74" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="137" cy="85" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="147" cy="82" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="157" cy="82" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="167" cy="87" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="142" cy="95" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="153" cy="98" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="164" cy="95" r="3.5" fill="#D1D5DB" opacity="0.4"/>
+
+  <!-- Ball flight data -->
+  <path d="M 155 83 L 175 70" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 157 88 L 179 80" stroke="#FDE047" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 159 93 L 182 90" stroke="#FDE047" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Stats readout -->
+  <rect x="147" y="122" width="38" height="7" rx="2" fill="#D1FAE5" opacity="0.5"/>
+  <rect x="147" y="133" width="32" height="7" rx="2" fill="#D1FAE5" opacity="0.45"/>
+  <rect x="147" y="144" width="42" height="7" rx="2" fill="#D1FAE5" opacity="0.55"/>
+</svg>

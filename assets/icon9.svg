@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EC4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball9" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg9)"/>
+
+  <!-- Horizontal data bars with gradients -->
+  <rect x="25" y="130" width="45" height="6" rx="3" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="25" y="142" width="60" height="6" rx="3" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="25" y="154" width="38" height="6" rx="3" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="25" y="166" width="52" height="6" rx="3" fill="#FFFFFF" opacity="0.55"/>
+
+  <!-- Multiple trajectory lines (showing variation) -->
+  <path d="M 80 150 Q 110 70, 145 95" stroke="#FFFFFF" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.4" stroke-dasharray="4,3"/>
+  <path d="M 75 155 Q 110 60, 150 90" stroke="#FDE047" stroke-width="3.5"
+        fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 78 160 Q 112 80, 148 100" stroke="#FFFFFF" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.4" stroke-dasharray="4,3"/>
+
+  <!-- Golf ball -->
+  <circle cx="150" cy="90" r="34" fill="url(#ball9)"/>
+
+  <!-- Dimples -->
+  <circle cx="136" cy="76" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="150" cy="74" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="164" cy="78" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="134" cy="90" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="144" cy="87" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="156" cy="87" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="166" cy="91" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="139" cy="101" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="151" cy="104" r="4" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="163" cy="100" r="4" fill="#D1D5DB" opacity="0.4"/>
+
+  <!-- Speed streaks -->
+  <path d="M 154 88 L 175 75" stroke="#34D399" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 157 92 L 180 83" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 159 97 L 183 92" stroke="#34D399" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Info badges -->
+  <circle cx="175" cy="135" r="12" fill="#FFFFFF" opacity="0.25"/>
+  <text x="175" y="140" fill="#FFFFFF" font-size="10" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">mph</text>
+
+  <circle cx="155" cy="145" r="12" fill="#FFFFFF" opacity="0.25"/>
+  <text x="155" y="150" fill="#FFFFFF" font-size="10" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">rpm</text>
+</svg>

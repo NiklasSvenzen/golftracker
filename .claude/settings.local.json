@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python convert_icon.py:*)",
+      "Bash(for dir in C:/work/git/golftracker/app/src/main/res/mipmap-*/)",
+      "Bash(do cp \"$diric_launcher.png\" \"$diric_launcher_round.png\")",
+      "Bash(done)",
+      "Bash(gradlew.bat assembleDebug:*)",
+      "Bash(./gradlew.bat assembleDebug)",
+      "Bash(where:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

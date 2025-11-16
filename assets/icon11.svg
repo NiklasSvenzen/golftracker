@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg11" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22C55E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16A34A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ball11" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="200" height="200" rx="45" fill="url(#bg11)"/>
+
+  <!-- Grid -->
+  <line x1="50" y1="0" x2="50" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.12"/>
+  <line x1="100" y1="0" x2="100" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.12"/>
+  <line x1="150" y1="0" x2="150" y2="200" stroke="#FFFFFF" stroke-width="0.5" opacity="0.12"/>
+  <line x1="0" y1="50" x2="200" y2="50" stroke="#FFFFFF" stroke-width="0.5" opacity="0.12"/>
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#FFFFFF" stroke-width="0.5" opacity="0.12"/>
+  <line x1="0" y1="150" x2="200" y2="150" stroke="#FFFFFF" stroke-width="0.5" opacity="0.12"/>
+
+  <!-- Golfer silhouette (simplified swing position) -->
+  <circle cx="30" cy="125" r="6" fill="#FFFFFF" opacity="0.6"/>
+  <line x1="30" y1="131" x2="30" y2="150" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <line x1="30" y1="140" x2="25" y2="165" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <line x1="30" y1="140" x2="35" y2="165" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 30 135 L 48 115" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Golf club -->
+  <path d="M 48 115 L 65 90" stroke="#DCFCE7" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="65" cy="85" rx="9" ry="13" fill="#DCFCE7" transform="rotate(-30 65 85)"/>
+
+  <!-- Multiple swing path positions -->
+  <path d="M 35 155 Q 50 125, 68 88" stroke="#FCD34D" stroke-width="2"
+        fill="none" stroke-linecap="round" opacity="0.4" stroke-dasharray="3,2"/>
+  <path d="M 33 155 Q 48 120, 65 85" stroke="#FCD34D" stroke-width="2.5"
+        fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Impact point burst -->
+  <circle cx="65" cy="85" r="8" fill="none" stroke="#FCD34D" stroke-width="2" opacity="0.6"/>
+  <circle cx="65" cy="85" r="4" fill="#FCD34D" opacity="0.8"/>
+
+  <!-- Stats bars (club speed, ball speed, smash factor) -->
+  <rect x="20" y="35" width="8" height="42" rx="4" fill="#DCFCE7" opacity="0.7"/>
+  <rect x="33" y="25" width="8" height="52" rx="4" fill="#DCFCE7" opacity="0.85"/>
+  <rect x="46" y="32" width="8" height="45" rx="4" fill="#DCFCE7" opacity="0.75"/>
+  <rect x="59" y="28" width="8" height="49" rx="4" fill="#DCFCE7" opacity="0.8"/>
+
+  <!-- Ball trajectory with tracking points -->
+  <path d="M 68 85 Q 115 35, 155 80" stroke="#FFFFFF" stroke-width="4"
+        fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <circle cx="80" cy="70" r="3" fill="#FCD34D" opacity="0.8"/>
+  <circle cx="100" cy="50" r="3" fill="#FCD34D" opacity="0.7"/>
+  <circle cx="120" cy="45" r="3" fill="#FCD34D" opacity="0.6"/>
+  <circle cx="138" cy="55" r="3" fill="#FCD34D" opacity="0.7"/>
+
+  <!-- Max height indicator -->
+  <line x1="120" y1="45" x2="120" y2="32" stroke="#DCFCE7" stroke-width="1.5" opacity="0.7" stroke-dasharray="2,2"/>
+  <circle cx="120" cy="28" r="8" fill="#DCFCE7" opacity="0.3"/>
+  <text x="120" y="31" fill="#FFFFFF" font-size="8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">MAX</text>
+
+  <!-- Golf ball -->
+  <circle cx="155" cy="80" r="28" fill="url(#ball11)"/>
+
+  <!-- Dimples -->
+  <circle cx="144" cy="70" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="155" cy="68" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="166" cy="72" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="143" cy="80" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="152" cy="78" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="158" cy="78" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="167" cy="82" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="147" cy="89" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="156" cy="91" r="3" fill="#D1D5DB" opacity="0.4"/>
+  <circle cx="164" cy="88" r="3" fill="#D1D5DB" opacity="0.4"/>
+
+  <!-- Ball flight data -->
+  <rect x="150" y="115" width="35" height="6" rx="3" fill="#DCFCE7" opacity="0.5"/>
+  <rect x="150" y="125" width="28" height="6" rx="3" fill="#DCFCE7" opacity="0.45"/>
+  <rect x="150" y="135" width="40" height="6" rx="3" fill="#DCFCE7" opacity="0.55"/>
+
+  <!-- Labels -->
+  <text x="42" y="88" fill="#DCFCE7" font-size="8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold">CLUB</text>
+</svg>
